@@ -1,0 +1,23 @@
+{
+  "name": "notta-browser",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "unblocker",
+    "proxy"
+  ],
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "express": "^4.18.2",
+    "node-cache": "^5.1.2",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^23.5.3",
+    "puppeteer-extra": "^3.3.5",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "unblocker": "^2.3.0",
+    "user-agents": "^1.1.325",
+    "mime-types": "^2.1.35"
+  }
+}
